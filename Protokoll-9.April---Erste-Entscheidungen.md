@@ -1,14 +1,15 @@
 # Protokoll
 <h3>Welches Projektthema bearbeiten wir?</h3>
-* Spielerweiterung 
-_Thema: folgt!_
+* Spielerweiterung <br>
+* Thema: folgt!
 
 ***
 
 
 
 <h3>Welches IT-Thema wollen wir innerhalb des Projektes als Projektergebnis erstellen?</h3>
-* Erstellung einer Modifikation für das Videospiel Minecraft. _Thema der Modifaktion: folgt!_
+* Erstellung einer Modifikation für das Videospiel Minecraft. <br>
+* Thema der Modifaktion: folgt!
 
 ***
 
