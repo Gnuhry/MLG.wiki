@@ -1,4 +1,4 @@
-<h1>Welches Projektthema bearbeiten wir?<h1>
+<h1>Welches Projektthema bearbeiten wir?</h1>
 Folgt!
 
 
