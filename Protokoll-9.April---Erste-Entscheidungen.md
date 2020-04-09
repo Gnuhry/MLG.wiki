@@ -1,7 +1,9 @@
-<h1 style="color:red;">Welches Projektthema bearbeiten wir?</h1>
+<h1 class="text-red">Welches Projektthema bearbeiten wir?</h1>
 Folgt!
-`<h1 style="color:red;">Test</h1>`
+
+
 ***
+
 
 
 <h1 style="color:red;">Welches IT-Thema wollen wir innerhalb des Projektes als Projektergebnis erstellen?</h1>
