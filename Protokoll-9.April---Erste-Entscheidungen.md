@@ -1,4 +1,4 @@
-<h1 class="text-red">Welches Projektthema bearbeiten wir?</h1>
+<div class="text-red"><h1>Welches Projektthema bearbeiten wir?</h1></div>
 Folgt!
 
 
