@@ -34,4 +34,4 @@ Gemeinsames Arbeiten am Code: Mcreater mit GitHub als Sharing-Plattform
 ***
 
 <h1>Welches Vorgehen wählen wir? Wasserfall oder Scrum?</h1>
-Modifizierte Art von Scrum: genaueres folgt!``
+Modifizierte Art von Scrum: genaueres folgt!
