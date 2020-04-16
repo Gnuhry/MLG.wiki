@@ -41,13 +41,7 @@ Abarbeiten der To-Review Punkte
 Rückblick
 <br>
 <h3>Aufgaben</h3>
-.
-<br>
-<h4>Verantwortlich</h4>
-.
-<br>
-<h4>Termin</h4>
-.
+keine
 <br>
 </p>
 
@@ -65,13 +59,7 @@ Kanban-Board
 Dokumentation der Schritte in den Kanban-Karten (mit Datum und Beschreibung)
 <br>
 <h3>Aufgaben</h3>
-.
-<br>
-<h4>Verantwortlich</h4>
-.
-<br>
-<h4>Termin</h4>
-.
+keine
 <br>
 </p>
 
@@ -92,13 +80,7 @@ Projektmanagementtool gefunden<br>
 Spezifische Themenfindung am laufen
 <br>
 <h3>Aufgaben</h3>
-.
-<br>
-<h4>Verantwortlich</h4>
-.
-<br>
-<h4>Termin</h4>
-.
+keine
 <br>
 </p>
 
@@ -115,13 +97,7 @@ Was ist eine OPL? Wie gestalten wir diese?
 Mit Hilfe des Kanban-Board
 <br>
 <h3>Aufgaben</h3>
-.
-<br>
-<h4>Verantwortlich</h4>
-.
-<br>
-<h4>Termin</h4>
-.
+keine
 <br>
 </p>
 
