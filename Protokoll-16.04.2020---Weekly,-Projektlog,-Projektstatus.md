@@ -6,11 +6,11 @@
 </tr>
 <tr>
 <td><strong>Datum/Zeit</strong><br>XX.XX.2020/XX:XX</td>
-<td><strong>Ort/Raum</strong><br>Discord "TINF19AI2", Sprachchannel "grupppe-1"</td>
+<td><strong>Ort/Raum</strong><br>Discord "TINF19AI2", Sprachchannel "gruppe-1"</td>
 </tr>
 <tr>
 <td><strong>Anwesende</strong><br>Oliver Döring<br>Jannik Junker<br>Tim Köpper<br>Leander Prange<br>Hung Truong<br>Silas Wessely</td>
-<td><strong>Abwesende</strong></td>
+<td><strong>Abwesende</strong><br><br><br><br><br><br></td>
 </tr>
 <tr>
 <td><strong>Leitung der Besprechung</strong><br>Silas Wessely</td>
