@@ -1,5 +1,5 @@
 ### Weekly Protokolle:
 
-* [Erste Entscheidungen (9. April)](https://github.com/Gnuhry/PM_TINF19AI2/wiki/Protokoll-9.April---Erste-Entscheidungen)
+* [Erste Entscheidungen (09.04.2020)](https://github.com/Gnuhry/PM_TINF19AI2/wiki/Protokoll-9.April---Erste-Entscheidungen)
 * [Weekly, Projektlog, Projektstatus (16.04.2020)](https://github.com/Gnuhry/PM_TINF19AI2/wiki/Protokoll-16.04.2020---Weekly,-Projektlog,-Projektstatus)
 
