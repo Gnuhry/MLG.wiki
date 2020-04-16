@@ -9,7 +9,7 @@
 </tr>
 <tr>
 <td><strong>Anwesende</strong><br>Oliver Döring<br>Jannik Junker<br>Tim Köpper<br>Hung Truong<br>Silas Wessely</td>
-<td><strong>Abwesende</strong><br>Leander Prange<br> <br> <br> <br> <br>  <br></td>
+<td><strong>Abwesende</strong><br>Leander Prange<br> <br> <br> <br> <br></td>
 </tr>
 <tr>
 <td><strong>Leitung der Besprechung</strong><br>Silas Wessely</td>
