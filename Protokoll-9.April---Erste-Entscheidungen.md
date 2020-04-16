@@ -1,4 +1,3 @@
-# Protokoll
 <h3>Welches Projektthema bearbeiten wir?</h3>
 * Spielerweiterung <br>
 * Thema: folgt!
