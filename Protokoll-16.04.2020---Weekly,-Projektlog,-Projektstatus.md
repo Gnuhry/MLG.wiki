@@ -33,6 +33,8 @@
 <br>
 <br<
 
+<hr>
+
 <p>
 <h2>TOP1: Weekly</h2>
 <h3>Diskussion</h3>
@@ -53,6 +55,7 @@ Rückblick
 </p>
 
 <br>
+<hr>
 <br>
 
 <p>
@@ -76,6 +79,7 @@ Dokumentation der Schritte in den Kanban-Karten (mit Datum und Beschreibung)
 </p>
 
 <br>
+<hr>
 <br>
 
 <p>
@@ -102,6 +106,7 @@ Spezifische Themenfindung am laufen
 </p>
 
 <br>
+<hr>
 <br>
 
 <p>
