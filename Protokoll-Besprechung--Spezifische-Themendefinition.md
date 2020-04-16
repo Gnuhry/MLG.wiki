@@ -44,7 +44,7 @@ Mod-Ideen:<br>
 •	WettbewerbsMod<br>
 <br>
 <h3>Ergebnis</h3>
-1. Abstimmung:
+**1. Abstimmung:**<br>
 -Digitaltechnik Schaltungen (Logik Schaltungen) (Multiblockstruktur) -4<br>
 -Survival Hardcore Modus -4<br>
 -Deko/Funktionale Blöcke für Workflow-Management Projekt -2<br>
@@ -54,7 +54,7 @@ Mod-Ideen:<br>
 -Trinken Mod -1<br>
 -Crafting-Beschränkung und Lockerung über die Zeit -1<br>
 <br>
-2. Abstimmung (Stechen):<br>
+**2. Abstimmung (Stechen):**<br>
 -Stechen zwischen Digitaltechnik Schaltung und Survival Hardcore Mod<br>
 -Digitaltechnik - 4<br>
 -Survival Hardcore – 1<br>
