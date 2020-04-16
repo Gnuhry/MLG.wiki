@@ -2,7 +2,7 @@
 
 <table>
 <tr>
-<td><strong>Thema der Besprechung</strong><br><Weekly>
+<td><strong>Thema der Besprechung</strong><br>Weekly</td>
 </tr>
 <tr>
 <td><strong>Datum/Zeit</strong><br>XX.XX.2020/XX:XX</td>
