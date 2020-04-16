@@ -1,5 +1,5 @@
 <h1>Weekly - Protokoll</h1>
-
+<img src="https://hcti.io/v1/image/1cfc454f-bd81-4bd7-b301-a4176139d4b3">
 <table>
 <tr>
 <td><strong>Thema der Besprechung</strong><br>Weekly</td>
