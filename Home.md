@@ -1,2 +1,1 @@
-Welcome to the PM_TINF19AI2 wiki!
-![]( https://hcti.io/v1/image/2da4315e-3d6f-42c1-98d8-1dd8913b3462)
+![]( https://hcti.io/v1/image/8ea97e86-2b6b-42c3-a8f7-e2b7109ea906)
