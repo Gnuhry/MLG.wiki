@@ -106,7 +106,7 @@ keine
 Sollten wir den Redstone-Mod als Projekt behalten? Nein, da mit MCreater keine Redstone-Strukturen erschaffen werden können. Das Projektteam entscheidet sich zur zweiten Auswahl einer "Survival Hardcore Modifikation". Die sich in verschiedene Bereiche unterteilen lässt. 
 
 Brainstorming zur Survival Hardcore Modifikation:
-<ol>
+<ul>
 <li>Durst einführen (In der Wüste und Hölle stärker)</li>
 <li>Getränke einführen</li>
 <li>Temperatur einführen</li>
@@ -114,7 +114,7 @@ Brainstorming zur Survival Hardcore Modifikation:
 <li>Quests / Leveln / Research Table</li>
 <li>Rucksäcke</li>
 <li>Erschwertes Crafting (bspw. 1x Oak -> 2x Planks)</li>
-</ol>
+</ul>
 
 Zieldefinierung zum Projekt:
 <ul>
