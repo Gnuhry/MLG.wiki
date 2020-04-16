@@ -1,11 +1,10 @@
 <h1>Weekly - Protokoll</h1>
-<img src="https://hcti.io/v1/image/1cfc454f-bd81-4bd7-b301-a4176139d4b3">
 <table>
 <tr>
-<td><strong>Thema der Besprechung</strong><br>Weekly</td>
+<td rowspan="2"><strong>Thema der Besprechung</strong><br>Weekly</td>
 </tr>
 <tr>
-<td><strong>Datum/Zeit</strong><br>XX.XX.2020/XX:XX</td>
+<td><strong>Datum/Zeit</strong><br>15.04.2020/09:15 - 10:15</td>
 <td><strong>Ort/Raum</strong><br>Discord "TINF19AI2", Sprachchannel "gruppe-1"</td>
 </tr>
 <tr>
