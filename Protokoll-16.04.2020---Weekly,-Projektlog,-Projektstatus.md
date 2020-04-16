@@ -16,9 +16,6 @@
 <td><strong>Leitung der Besprechung</strong><br>Silas Wessely</td>
 <td><strong>Protokollführung</strong><br>Hung Truong</td>
 </tr>
-<tr>
-<td><strong>Protokoll</strong></td>
-</tr>
 
 <br>
 <p>
