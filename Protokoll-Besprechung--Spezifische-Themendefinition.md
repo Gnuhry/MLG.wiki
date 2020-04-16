@@ -44,17 +44,19 @@ Mod-Ideen:<br>
 •	WettbewerbsMod<br>
 <br>
 <h3>Ergebnis</h3>
-Digitaltechnik Schaltungen (Logik Schaltungen) (Multiblockstruktur) -4<br>
-Survival Hardcore Modus -4<br>
-Deko/Funktionale Blöcke für Workflow-Management Projekt -2<br>
-DB Mod -1<br>
-Neue Dimension -1<br>
-Rucksäcke – 1<br>
-Trinken Mod -1<br>
-Crafting-Beschränkung und Lockerung über die Zeit -1<br>
+1. Abstimmung:
+-Digitaltechnik Schaltungen (Logik Schaltungen) (Multiblockstruktur) -4<br>
+-Survival Hardcore Modus -4<br>
+-Deko/Funktionale Blöcke für Workflow-Management Projekt -2<br>
+-DB Mod -1<br>
+-Neue Dimension -1<br>
+-Rucksäcke – 1<br>
+-Trinken Mod -1<br>
+-Crafting-Beschränkung und Lockerung über die Zeit -1<br>
 <br>
-Stechen zwischen Digitaltechnik Schaltung und Survival Hardcore Mod<br>
-Digitaltechnik - 4<br>
-Survival Hardcore – 1<br>
+2. Abstimmung (Stechen):<br>
+-Stechen zwischen Digitaltechnik Schaltung und Survival Hardcore Mod<br>
+-Digitaltechnik - 4<br>
+-Survival Hardcore – 1<br>
 <br>
 **->Digitaltechnik Schaltungen Mod (Logik Schaltungen) (Multiblockstruktur)**
