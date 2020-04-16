@@ -1,3 +1,7 @@
+### Projektmanagement:
+* [Pflichtenheft](https://github.com/Gnuhry/PM_TINF19AI2/wiki/Pflichtenheft)
+* [Projektstatus](https://github.com/Gnuhry/PM_TINF19AI2/wiki/Projektstatus)
+
 ### Weekly Protokolle:
 
 * [Erste Entscheidungen (09.04.2020)](https://github.com/Gnuhry/PM_TINF19AI2/wiki/Protokoll-9.April---Erste-Entscheidungen)
