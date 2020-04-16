@@ -1,7 +1,7 @@
 <h1>Weekly - Protokoll</h1>
 <table>
 <tr>
-<td colspan="2"><strong>Thema der Besprechung</strong><br>Weekly</td>
+<td colspan="2"><strong>Thema der Besprechung</strong><br>Weekly und Weiteres</td>
 </tr>
 <tr>
 <td><strong>Datum/Zeit</strong><br>15.04.2020/09:15 - 10:15</td>
