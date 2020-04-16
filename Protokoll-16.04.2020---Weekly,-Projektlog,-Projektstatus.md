@@ -1,4 +1,4 @@
-<h1>Weekly - Protokoll</h1>
+<h1>Meeting Protokoll</h1>
 <table>
 <tr>
 <td colspan="2"><strong>Thema der Besprechung</strong><br>Weekly und Weiteres</td>
