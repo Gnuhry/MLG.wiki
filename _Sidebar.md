@@ -8,4 +8,5 @@
 
 ### Weiteres
 * [Spezifische Themendefinition](https://github.com/Gnuhry/PM_TINF19AI2/wiki/Protokoll-Besprechung--Spezifische-Themendefinition)
+* [Weitere Links](https://github.com/Gnuhry/PM_TINF19AI2/wiki/Links)
 
