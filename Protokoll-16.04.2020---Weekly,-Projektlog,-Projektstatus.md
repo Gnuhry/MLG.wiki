@@ -1,15 +1,15 @@
 <h1>Weekly - Protokoll</h1>
 <table>
 <tr>
-<td colspan="2" text-align="center"><strong>Thema der Besprechung</strong><br>Weekly</td>
+<td colspan="2"><strong>Thema der Besprechung</strong><br>Weekly</td>
 </tr>
 <tr>
 <td><strong>Datum/Zeit</strong><br>15.04.2020/09:15 - 10:15</td>
 <td><strong>Ort/Raum</strong><br>Discord "TINF19AI2", Sprachchannel "gruppe-1"</td>
 </tr>
 <tr>
-<td><strong>Anwesende</strong><br>Oliver Döring<br>Jannik Junker<br>Tim Köpper<br>Leander Prange<br>Hung Truong<br>Silas Wessely</td>
-<td><strong>Abwesende</strong><br>keine<br> <br> <br> <br> <br>  <br></td>
+<td><strong>Anwesende</strong><br>Oliver Döring<br>Jannik Junker<br>Tim Köpper<br>Hung Truong<br>Silas Wessely</td>
+<td><strong>Abwesende</strong><br>Leander Prange<br> <br> <br> <br> <br>  <br></td>
 </tr>
 <tr>
 <td><strong>Leitung der Besprechung</strong><br>Silas Wessely</td>
