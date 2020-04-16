@@ -16,6 +16,3 @@
 <td><strong>Leitung der Besprechung</strong></td>
 <td><strong>Protokollführung</strong></td>
 </tr>
-<tr>
-<td><strong>Protokoll</strong></td>
-</tr>
