@@ -19,42 +19,42 @@
 <p>
 <h2>TOP1: Spezifische Themendefinition</h2>
 <h3>Diskussion</h3>
-Mod-Ideen:
-•	Deko/Funktionale Blöcke für Workflow-Management Projekt
-•	Neue Rohstoffe
-•	Neue Dimension
-•	Digitaltechnik Schaltungen (Logik Schaltungen) (Multiblockstruktur)
-•	Crafting-Beschränkung und Lockerung über die Zeit
-•	DB Mod
-•	Rucksäcke
-•	Gewichts Mod und Training
-•	Wetter, Stürme
-•	Neue Entitys
-•	Pokemon Mod
-•	Minecraft Sims
-•	World Generator/Höhlen Überarbeitung
-•	Sound Überarbeitung
-•	Umweltmod
-•	Trinken Mod
-•	Survival Hardcore Modus
-•	Dating in Minecraft
-•	Handy Mod
-•	World Edit für neuere Versionen
-•	Landwirtschaftssimulator Minecraft
-•	WettbewerbsMod
+Mod-Ideen:<br>
+•	Deko/Funktionale Blöcke für Workflow-Management Projekt<br>
+•	Neue Rohstoffe<br>
+•	Neue Dimension<br>
+•	Digitaltechnik Schaltungen (Logik Schaltungen) (Multiblockstruktur)<br>
+•	Crafting-Beschränkung und Lockerung über die Zeit<br>
+•	DB Mod<br>
+•	Rucksäcke<br>
+•	Gewichts Mod und Training<br>
+•	Wetter, Stürme<br>
+•	Neue Entitys<br>
+•	Pokemon Mod<br>
+•	Minecraft Sims<br>
+•	World Generator/Höhlen Überarbeitung<br>
+•	Sound Überarbeitung<br>
+•	Umweltmod<br>
+•	Trinken Mod<br>
+•	Survival Hardcore Modus<br>
+•	Dating in Minecraft<br>
+•	Handy Mod<br>
+•	World Edit für neuere Versionen<br>
+•	Landwirtschaftssimulator Minecraft<br>
+•	WettbewerbsMod<br>
 <br>
 <h3>Ergebnis</h3>
-Digitaltechnik Schaltungen (Logik Schaltungen) (Multiblockstruktur) -4
-Survival Hardcore Modus -4
-Deko/Funktionale Blöcke für Workflow-Management Projekt -2
-DB Mod -1
-Neue Dimension -1
-Rucksäcke – 1
-Trinken Mod -1
-Crafting-Beschränkung und Lockerung über die Zeit -1
-
-Stechen zwischen Digitaltechnik Schaltung und Survival Hardcore Mod
-Digitaltechnik - 4
-Survival Hardcore – 1
-
-**=Digitaltechnik Schaltungen Mod (Logik Schaltungen) (Multiblockstruktur)**
+Digitaltechnik Schaltungen (Logik Schaltungen) (Multiblockstruktur) -4<br>
+Survival Hardcore Modus -4<br>
+Deko/Funktionale Blöcke für Workflow-Management Projekt -2<br>
+DB Mod -1<br>
+Neue Dimension -1<br>
+Rucksäcke – 1<br>
+Trinken Mod -1<br>
+Crafting-Beschränkung und Lockerung über die Zeit -1<br>
+<br>
+Stechen zwischen Digitaltechnik Schaltung und Survival Hardcore Mod<br>
+Digitaltechnik - 4<br>
+Survival Hardcore – 1<br>
+<br>
+**->Digitaltechnik Schaltungen Mod (Logik Schaltungen) (Multiblockstruktur)**
