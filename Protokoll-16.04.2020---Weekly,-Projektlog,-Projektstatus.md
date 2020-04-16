@@ -9,7 +9,7 @@
 <td><strong>Ort/Raum</strong><br>Discord "TINF19AI2", Sprachchannel "grupppe-1"</td>
 </tr>
 <tr>
-<td><strong>Anwesende</strong>Oliver Döring<br>Jannik Junker<br>Tim Köpper<br>Leander Prange<br>Hung Truong<br>Silas Wessely</td>
+<td><strong>Anwesende</strong><br>Oliver Döring<br>Jannik Junker<br>Tim Köpper<br>Leander Prange<br>Hung Truong<br>Silas Wessely</td>
 <td><strong>Abwesende</strong></td>
 </tr>
 <tr>
