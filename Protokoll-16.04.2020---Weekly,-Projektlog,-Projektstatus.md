@@ -19,3 +19,109 @@
 <tr>
 <td><strong>Protokoll</strong></td>
 </tr>
+
+<br>
+<p>
+<h2>Tagesordnung</h2>
+<ol>
+<li>Weekly</li>
+<li>Projektlog</li>
+<li>Projektstatus</li>
+<li>Offene Punkte Liste</li>
+</p>
+
+<br>
+<br<
+
+<p>
+<h2>TOP1: Weekly</h2>
+<h3>Diskussion</h3>
+Abarbeiten der To-Review Punkte
+<br>
+<h3>Ergebnis</h3>
+Rückblick
+<br>
+<h3>Aufgaben</h3>
+.
+<br>
+<h4>Verantwortlich</h4>
+.
+<br>
+<h4>Termin</h4>
+.
+<br>
+</p>
+
+<br>
+<br>
+
+<p>
+<h2>TOP2: Projektlog</h2>
+<h3>Diskussion</h3>
+Wie erstellen wir den Projektlog?
+<br>
+<h3>Ergebnis</h3>
+Kanban-Board
+Dokumentation der Schritte in den Kanban-Karten (mit Datum und Beschreibung)
+<br>
+<h3>Aufgaben</h3>
+.
+<br>
+<h4>Verantwortlich</h4>
+.
+<br>
+<h4>Termin</h4>
+.
+<br>
+</p>
+
+<br>
+<br>
+
+<p>
+<h2>TOP3: Projektstatus</h2>
+<h3>Diskussion</h3>
+Diskussion über den derzeitigen Projektstatus
+<br>
+<h3>Ergebnis</h3>
+<strong>gut</strong><br>
+Zeitmanagement gut<br>
+Themenauswahl erfolgreich<br>
+Projektmanagementtool gefunden<br>
+Spezifische Themenfindung am laufen
+<br>
+<h3>Aufgaben</h3>
+.
+<br>
+<h4>Verantwortlich</h4>
+.
+<br>
+<h4>Termin</h4>
+.
+<br>
+</p>
+
+<br>
+<br>
+
+<p>
+<h2>TOP4: Offene Punkte Liste</h2>
+<h3>Diskussion</h3>
+Was ist eine OPL? Wie gestalten wir diese?
+<br>
+<h3>Ergebnis</h3>
+Mit Hilfe des Kanban-Board
+<br>
+<h3>Aufgaben</h3>
+.
+<br>
+<h4>Verantwortlich</h4>
+.
+<br>
+<h4>Termin</h4>
+.
+<br>
+</p>
+
+
+
