@@ -127,7 +127,28 @@ Zieldefinierung zum Projekt:
 <li><italic>Prüfen, ob man Redstone-Schaltungen im MCreator inplimentieren können</italic></li>
 </ul>
 
+<br>
 </p>
+
+<p>
+<strong>Bis zum 23.04.2020 wird geprüft, ob wir mit dem MCreator die Logik-Gatter implimentieren können. Dazu recherchiert Jannik, ob das setzen von In- und Output in dem Tool möglich ist. 
+Wenn diese Möglichkeit nicht besteht beschließen wir am 23.04.2020, dass wir statt der Logik-Gatter-Mod eine Hardcore-Survival-Mod erstellen. </strong>
+</p>
+
+<p>
+<h2>Logik-Gatter-Mod: Brainstorming zum Inhalt</h2>
+<ul>
+<li>AND-Gate</li>
+<li>OR-Gate</li>
+<li>XOR-Gate</li>
+<li>NOT-Gate</li>
+<li>NOR-Gate</li>
+<li>NAND-Gate</li>
+<li>Wireless-Redstone</li>
+<li>T-Flip-Flop</li>
+<li>RS-Flip-Flop</li>
+<li>... (Digitalvorlesung)</li>
+</ul>
 
 
 
