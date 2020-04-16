@@ -61,4 +61,4 @@ Mod-Ideen:<br>
 -Digitaltechnik - 4<br>
 -Survival Hardcore – 1<br>
 <br>
-**->Digitaltechnik Schaltungen Mod (Logik Schaltungen) (Multiblockstruktur)**
+<B>->Digitaltechnik Schaltungen Mod (Logik Schaltungen) (Multiblockstruktur)</B>
