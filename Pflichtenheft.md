@@ -1,4 +1,3 @@
-<h1>Pflichtenheft</h1>
 <h1>Minecraft-Logik-Gatter-Modifikations-Projekt</h1>
 <h4>Version 0.1</h4>
 
