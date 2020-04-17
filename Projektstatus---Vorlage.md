@@ -6,7 +6,7 @@
 <td width="80px"></td><td width="150px">Erstellt am:</td><td width="300px">16.04.2020</td></tr>
 <tr><td>Projektnummer</td><td>Projekt_XYZ_v1.0</td>
 <td width="80px"></td><td>Erstellt von:</td><td>Silas Wessely</td></tr>
-<tr><td>Projektleitungsteam</td><td>Namen</td><td width="80px"></td><td>Status ab:</td><td>17.04.2020</td></tr>
+<tr><td>Projektleitungsteam</td><td>OD, TK, LP, JJ, HT, SW</td><td width="80px"></td><td>Status ab:</td><td>17.04.2020</td></tr>
 </table>
 
 <img src="https://hcti.io/v1/image/f085703d-4d7e-466b-89ac-dd06355ccddf">
