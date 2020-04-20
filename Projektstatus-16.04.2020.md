@@ -13,7 +13,7 @@
 <tr>
 <td>Projektleitungsteam</td><td>OD, TK, LP, JJ, HT, SW</td><td width="80px"></td><td>Status ab:</td><td>17.04.2020</td></tr>
 <tr>
-<td height="100px">Projektinhalt</td><td colspan="4"></td>
+<td height="100px">Projektinhalt</td><td colspan="4">Implementierung einer Modifikation für das Computerspiel Minecraft mit dem Ziel komplex, logische Redstoneschaltungen zu kompremieren und zu erleichtern.</td>
 </table>
 
 <img src="https://hcti.io/v1/image/f085703d-4d7e-466b-89ac-dd06355ccddf">
