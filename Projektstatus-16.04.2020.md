@@ -27,14 +27,14 @@
 </tr>
 <tr>
 <td rowspan="2">09.04.2020</td>
-<td colspan="3">Test</td><td rowspan="2">1</td><td colspan="3">Test2</td><td rowspan="2">2</td>
+<td colspan="3">Test</td><td rowspan="2">16.<br>04.<br>20</td><td colspan="3">Test2</td><td rowspan="2">2</td>
 <td colspan="3">Test3</td><td rowspan="2">3</td><td colspan="3">Test4</td><td rowspan="2">4</td>
 <td colspan="3">Test5</td><td rowspan="2">5</td><td colspan="3">Test6</td><td rowspan="2">6</td>
 <td rowspan="2">XX.XX.XXXX</td>
 </tr>
 <tr>
-<td width="20px">X</td><td width="20px"></td><td width="20px"></td>
-<td width="20px">X</td><td width="20px"></td><td width="20px"></td>
+<td width="20px"></td><td width="20px"></td><td width="20px">X</td>
+<td width="20px"></td><td width="20px">X</td><td width="20px"></td>
 <td width="20px">X</td><td width="20px"></td><td width="20px"></td>
 <td width="20px">X</td><td width="20px"></td><td width="20px"></td>
 <td width="20px">X</td><td width="20px"></td><td width="20px"></td>
