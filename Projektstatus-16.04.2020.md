@@ -61,15 +61,15 @@
 
 <table>
 <tr>
-<td><img src="https://hcti.io/v1/image/f5ea4ec8-6526-4d9f-9c46-dd87dc578d76" width="70px">   </td>
+<td width="80px"><img src="https://hcti.io/v1/image/f5ea4ec8-6526-4d9f-9c46-dd87dc578d76" width="70px"></td>
 <td>Projekt ist kritisch</td><td width="665px"></td>
 </tr>
 <tr>
-<td><img src="https://hcti.io/v1/image/34673ed0-7737-4b60-95fc-c7b3e4957eed" width="70px">.</td>
+<td width="80px"><img src="https://hcti.io/v1/image/34673ed0-7737-4b60-95fc-c7b3e4957eed" width="70px"></td>
 <td>Projekt ist teilweise kritisch</td><td width="665px"></td>
 </tr>
 <tr>
-<td><img src="https://hcti.io/v1/image/b5043086-9d02-4cc7-a11f-cbaaab52452a" width="70px">.</td>
+<td width="80px"><img src="https://hcti.io/v1/image/b5043086-9d02-4cc7-a11f-cbaaab52452a" width="70px"></td>
 <td>Projekt liegt im Plan</td><td width="665px"></td>
 </tr>
 </table>
