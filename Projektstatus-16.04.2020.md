@@ -69,7 +69,7 @@
 <td>Projekt ist teilweise kritisch</td><td width="665px"></td>
 </tr>
 <tr>
-<td><img src="https://hcti.io/v1/image/b5043086-9d02-4cc7-a11f-cbaaab52452a" width="70px">   </td>
+<td><img src="https://hcti.io/v1/image/b5043086-9d02-4cc7-a11f-cbaaab52452a" width="70px">.</td>
 <td>Projekt liegt im Plan</td><td width="665px"></td>
 </tr>
 </table>
