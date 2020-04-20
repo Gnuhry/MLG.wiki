@@ -1,6 +1,11 @@
 ### Projektmanagement
 -[Pflichtenheft](https://github.com/Gnuhry/PM_TINF19AI2/wiki/Pflichtenheft)<br>
--[Projektstatus](https://github.com/Gnuhry/PM_TINF19AI2/wiki/Projektstatus)
+-[Projektstatus-Vorlage](https://github.com/Gnuhry/PM_TINF19AI2/wiki/Projektstatus-Vorlage)
+
+***
+
+### Projektstatus (wöchentlich)
+-[Projektstatus 16.04.2020] (
 
 ***
 
