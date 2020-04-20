@@ -65,11 +65,11 @@
 <td>Projekt ist kritisch</td><td width="665px"></td>
 </tr>
 <tr>
-<td><img src="https://hcti.io/v1/image/34673ed0-7737-4b60-95fc-c7b3e4957eed" width="70px"><br>Gelb</td>
+<td><img src="https://hcti.io/v1/image/34673ed0-7737-4b60-95fc-c7b3e4957eed" width="70px">   </td>
 <td>Projekt ist teilweise kritisch</td><td width="665px"></td>
 </tr>
 <tr>
-<td><img src="https://hcti.io/v1/image/b5043086-9d02-4cc7-a11f-cbaaab52452a" width="70px"><br>Grün</td>
+<td><img src="https://hcti.io/v1/image/b5043086-9d02-4cc7-a11f-cbaaab52452a" width="70px">   </td>
 <td>Projekt liegt im Plan</td><td width="665px"></td>
 </tr>
 </table>
