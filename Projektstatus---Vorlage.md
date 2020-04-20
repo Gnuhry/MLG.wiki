@@ -13,7 +13,7 @@
 <tr>
 <td>Projektleitungsteam</td><td>OD, TK, LP, JJ, HT, SW</td><td width="80px"></td><td>Status ab:</td><td>17.04.2020</td></tr>
 <tr>
-<td height="100px">Projektinhalt</td><td colspan="4"></td>
+<td height="100px">Projektinhalt</td><td colspan="4">Implementierung einer Modifikation für das Computerspiel Minecraft mit dem Ziel komplex, logische Redstoneschaltungen zu kompremieren und zu erleichtern.</td>
 </table>
 
 <img src="https://hcti.io/v1/image/f085703d-4d7e-466b-89ac-dd06355ccddf">
@@ -59,15 +59,15 @@
 
 <table>
 <tr>
-<td><img src="https://hcti.io/v1/image/f5ea4ec8-6526-4d9f-9c46-dd87dc578d76" width="70px"></td>
+<td width="80px"><img src="https://hcti.io/v1/image/f5ea4ec8-6526-4d9f-9c46-dd87dc578d76" width="70px"></td>
 <td>Projekt ist kritisch</td><td width="665px"></td>
 </tr>
 <tr>
-<td><img src="https://hcti.io/v1/image/34673ed0-7737-4b60-95fc-c7b3e4957eed" width="70px"></td>
+<td width="80px"><img src="https://hcti.io/v1/image/34673ed0-7737-4b60-95fc-c7b3e4957eed" width="70px"></td>
 <td>Projekt ist teilweise kritisch</td><td width="665px"></td>
 </tr>
 <tr>
-<td><img src="https://hcti.io/v1/image/b5043086-9d02-4cc7-a11f-cbaaab52452a" width="70px"></td>
+<td width="80px"><img src="https://hcti.io/v1/image/b5043086-9d02-4cc7-a11f-cbaaab52452a" width="70px"></td>
 <td>Projekt liegt im Plan</td><td width="665px"></td>
 </tr>
 </table>
