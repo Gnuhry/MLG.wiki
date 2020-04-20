@@ -61,7 +61,7 @@
 
 <table>
 <tr>
-<td><img src="https://hcti.io/v1/image/f5ea4ec8-6526-4d9f-9c46-dd87dc578d76" width="70px"><br>Rot</td>
+<td><img src="https://hcti.io/v1/image/f5ea4ec8-6526-4d9f-9c46-dd87dc578d76" width="70px"><br>.</td>
 <td>Projekt ist kritisch</td><td width="665px"></td>
 </tr>
 <tr>
