@@ -27,14 +27,14 @@
 </tr>
 <tr>
 <td rowspan="2">09.04.2020</td>
-<td colspan="3">Test</td><td rowspan="2">16.<br>04.<br>20</td><td colspan="3">Test2</td><td rowspan="2">2</td>
+<td colspan="3">Test</td><td rowspan="2"></td><td colspan="3">Test2</td><td rowspan="2">2</td>
 <td colspan="3">Test3</td><td rowspan="2">3</td><td colspan="3">Test4</td><td rowspan="2">4</td>
 <td colspan="3">Test5</td><td rowspan="2">5</td><td colspan="3">Test6</td><td rowspan="2">6</td>
 <td rowspan="2">XX.XX.XXXX</td>
 </tr>
 <tr>
-<td width="20px"></td><td width="20px"></td><td width="20px">X</td>
 <td width="20px"></td><td width="20px">X</td><td width="20px"></td>
+<td width="20px">X</td><td width="20px"></td><td width="20px"></td>
 <td width="20px">X</td><td width="20px"></td><td width="20px"></td>
 <td width="20px">X</td><td width="20px"></td><td width="20px"></td>
 <td width="20px">X</td><td width="20px"></td><td width="20px"></td>
@@ -49,9 +49,11 @@
 <td colspan="2" width="615px"><strong>Erreichte Meilensteine</strong></td>
 </head>
 <tbody>
-<tr><td width="150"><i>Zieldatum</i></td><td width="465"><i>Meilenstein</i></td>
+<tr><td width="150" style="border-bottem: solid 3px black;"><i>Zieldatum</i></td><td width="465"><i>Meilenstein</i></td>
 <td width="150"><i>Erreicht am</i></td><td width="465"><i>Meilenstein</i></td></tr>
-<tr><td></td><td></td><td></td><td></td></tr>
+<tr><td>22.04.2020</td><td>Fertigstellung aller PM-Dokumente zur Initialisierungsphase</td><td></td></tr>
+<tr><td>23.04.2020</td><td>Entscheidung zum Modifikationsthema</td><td></td><td></td></tr>
+<tr><td>23.04.2020</td><td>Projektdefinition</td></tr>
 </tbody>
 </table>
 
