@@ -70,7 +70,7 @@
 </tr>
 <tr>
 <td width="80px"><img src="https://hcti.io/v1/image/b5043086-9d02-4cc7-a11f-cbaaab52452a" width="70px"></td>
-<td>Projekt liegt im Plan</td><td width="665px"></td>
+<td>Projekt liegt im Plan</td><td width="665px">Alle Aufgaben wurden erfolgreich abgeschlossen.</td>
 </tr>
 </table>
 <img src="https://hcti.io/v1/image/ed3d7ef0-4c17-49b4-8d72-3169831f92e6" width="50">
