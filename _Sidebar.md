@@ -1,17 +1,17 @@
 ### Projektmanagement
--[Pflichtenheft](https://github.com/Gnuhry/PM_TINF19AI2/wiki/Pflichtenheft)<br>
--[Projektstatus-Vorlage](https://github.com/Gnuhry/PM_TINF19AI2/wiki/Projektstatus---Vorlage)
+- [Pflichtenheft](https://github.com/Gnuhry/PM_TINF19AI2/wiki/Pflichtenheft)<br>
+- [Projektstatus-Vorlage](https://github.com/Gnuhry/PM_TINF19AI2/wiki/Projektstatus---Vorlage)
 
 ***
 
 ### Projektstatus (wöchentlich)
--[Projektstatus (16.04.2020)](https://github.com/Gnuhry/PM_TINF19AI2/wiki/Projektstatus-16.04.2020)
+- [Projektstatus (16.04.2020)](https://github.com/Gnuhry/PM_TINF19AI2/wiki/Projektstatus-16.04.2020)
 
 ***
 
 ### Externe Dateien
--<a href="https://1drv.ms/x/s!ArVMeQIU12xUth1B8Py_FvO7YpVA?e=YOrfzI">Projektlog</a> <br>
--[Gemeinsames Protokoll](https://yopad.eu/p/Gemeinsames_Protokoll_Modifikation-365days) <br>
+- <a href="https://1drv.ms/x/s!ArVMeQIU12xUth1B8Py_FvO7YpVA?e=YOrfzI">Projektlog</a> <br>
+- <a href="https://yopad.eu/p/Gemeinsames_Protokoll_Modifikation-365days">Gemeinsames Protokoll</a> <br>
 -
 
 
@@ -19,12 +19,12 @@
 
 
 ### Weekly Protokolle
--[Erste Entscheidungen (09.04.2020)](https://github.com/Gnuhry/PM_TINF19AI2/wiki/Protokoll-9.April---Erste-Entscheidungen)<br>
--[Weekly, Projektlog, Projektstatus (16.04.2020)](https://github.com/Gnuhry/PM_TINF19AI2/wiki/Protokoll-16.04.2020---Weekly,-Projektlog,-Projektstatus)
+- [Erste Entscheidungen (09.04.2020)](https://github.com/Gnuhry/PM_TINF19AI2/wiki/Protokoll-9.April---Erste-Entscheidungen)<br>
+- [Weekly, Projektlog, Projektstatus (16.04.2020)](https://github.com/Gnuhry/PM_TINF19AI2/wiki/Protokoll-16.04.2020---Weekly,-Projektlog,-Projektstatus)
 
 ***
 
 ### Weiteres
--[Spezifische Themendefinition](https://github.com/Gnuhry/PM_TINF19AI2/wiki/Protokoll-Besprechung--Spezifische-Themendefinition)<br>
--[Weitere Links](https://github.com/Gnuhry/PM_TINF19AI2/wiki/Links)
+- [Spezifische Themendefinition](https://github.com/Gnuhry/PM_TINF19AI2/wiki/Protokoll-Besprechung--Spezifische-Themendefinition)<br>
+- [Weitere Links](https://github.com/Gnuhry/PM_TINF19AI2/wiki/Links)
 
