@@ -9,6 +9,13 @@
 
 ***
 
+### Externe Dateien
+- [Projektlog](https://1drv.ms/x/s!ArVMeQIU12xUth1B8Py_FvO7YpVA?e=YOrfzI)
+
+
+***
+
+
 ### Weekly Protokolle
 -[Erste Entscheidungen (09.04.2020)](https://github.com/Gnuhry/PM_TINF19AI2/wiki/Protokoll-9.April---Erste-Entscheidungen)<br>
 -[Weekly, Projektlog, Projektstatus (16.04.2020)](https://github.com/Gnuhry/PM_TINF19AI2/wiki/Protokoll-16.04.2020---Weekly,-Projektlog,-Projektstatus)
