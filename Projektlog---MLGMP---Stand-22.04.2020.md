@@ -4,8 +4,8 @@
 <table>
 <thead>
 <td width="30px">ID</td><td width="60px">Typ</td>
-<td width="60px"</td><td width="150px">Task / Meilensteine</td>
-<td width="30px">erledigt von</td><td width="30px"4-Augen-Sign"</td>
+<td width="60px">Datum</td><td width="150px">Task / Meilensteine</td>
+<td width="30px">erledigt von</td><td width="30px">4-Augen-Sign"</td>
 </thead> 
 
 <tbody>
