@@ -12,7 +12,8 @@
 ### Externe Dateien
 - <a href="https://1drv.ms/x/s!ArVMeQIU12xUth1B8Py_FvO7YpVA?e=YOrfzI">Projektlog</a> <br>
 - <a href="https://yopad.eu/p/Gemeinsames_Protokoll_Modifikation-365days">Gemeinsames Protokoll</a> <br>
-- <a href="https://1drv.ms/x/s!ArVMeQIU12xUtiCRoLBiumDSOYLf?e=YoUtq9">Budgetrechnung</a>
+- <a href="https://1drv.ms/x/s!ArVMeQIU12xUtiCRoLBiumDSOYLf?e=YoUtq9">Budgetrechnung</a> <br>
+- <a href="https://1drv.ms/w/s!ArVMeQIU12xUtiJeeX31AtIfqdQr?e=yzbPj0">Pflichtenheft</a> 
 
 
 ***
