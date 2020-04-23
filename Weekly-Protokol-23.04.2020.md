@@ -57,6 +57,7 @@ Die ersten Aufgaben wurden bereits bearbeitet und eine Fragen beantwortet. Das P
      <ul>
      <li> Java Entwicklungsoberfläche unpraktisch</li>
      <li>Empfehlung von Jannik: Eclipse nutzen, abspeichern und dann im MCreator öffenen</li>
+</ul>
 <br><br>
 4. Sharing GitHub f. Prof<br>
 GitHub Repo kann nur geteilt werden, wenn es öffentlich ist. Hung stellt es auf öffentlich. <br>
@@ -68,7 +69,8 @@ Jannik schickt Ulf den Link. <br>
   <li>MLG - MeinKraft-Logik-Gatter</li>
   <li>Minecraft Crew</li>
   <li>MeinKraft</li>
-  <li>LWCQ - Langeweile während Corona Quarantäne</li><br>
+  <li>LWCQ - Langeweile während Corona Quarantäne</li>
+</ul>
   Logo: LP, OD, TK<br>
 <br><br>
 7. Custom-Textur<br>
@@ -96,6 +98,7 @@ Jannik schickt Ulf den Link. <br>
   <ul>
   <li>Jannik und Silas erstellen eine Mod-Website. Jeder kann sich beteiligen, wenn Interesse besteht.</li>
   <li>Der erste Schritt ist die Erstellung eines Konzeptes für die Seite</li>
+</ul>
 <br><br>
 11. Pflichtenheft<br>
 <br><br>
