@@ -1,6 +1,6 @@
 ### Projektstatus (wöchentlich)
 - [Projektstatus (16.04.2020)](https://github.com/Gnuhry/PM_TINF19AI2/wiki/Projektstatus-16.04.2020)
-
+- [Projektstatus (23.04.2020)](https://github.com/Gnuhry/PM_TINF19AI2/wiki/Projektstatus-23.04.2020)
 
 ***
 
