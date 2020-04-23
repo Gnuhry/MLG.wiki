@@ -1,9 +1,3 @@
-### Vorlagen
-- [Weekly Vorlage](https://github.com/Gnuhry/PM_TINF19AI2/wiki/Weekly---Vorlage)
-- [Projektstatus-Vorlage](https://github.com/Gnuhry/PM_TINF19AI2/wiki/Projektstatus---Vorlage)
-
-***
-
 ### Projektstatus (wöchentlich)
 - [Projektstatus (16.04.2020)](https://github.com/Gnuhry/PM_TINF19AI2/wiki/Projektstatus-16.04.2020)
 
@@ -25,6 +19,13 @@
 - [Weekly (23.04.2020)](https://github.com/Gnuhry/PM_TINF19AI2/wiki/Protokol-23.04.2020)
 
 ***
+
+### Vorlagen
+- [Weekly Vorlage](https://github.com/Gnuhry/PM_TINF19AI2/wiki/Weekly---Vorlage)
+- [Projektstatus-Vorlage](https://github.com/Gnuhry/PM_TINF19AI2/wiki/Projektstatus---Vorlage)
+
+***
+
 
 ### Weiteres
 - [Spezifische Themendefinition](https://github.com/Gnuhry/PM_TINF19AI2/wiki/Protokoll-Besprechung--Spezifische-Themendefinition)<br>
