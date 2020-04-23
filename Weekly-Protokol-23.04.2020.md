@@ -11,8 +11,8 @@
 <td><strong>Abwesende</strong><br>Oliver Döring<br>Jannik Junker<br>Tim Köpper<br>Leander Prange<br>Hung Truong<br>Silas Wessely</td>
 </tr>
 <tr>
-<td><strong>Leitung der Besprechung</strong><br>X</td>
-<td><strong>Protokollführung</strong><br>X</td>
+<td><strong>Leitung der Besprechung</strong><br>Silas Wessely</td>
+<td><strong>Protokollführung</strong><br>Silas Wessely</td>
 </tr>
 </table>
 
