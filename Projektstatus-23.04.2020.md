@@ -51,9 +51,9 @@
 <tbody>
 <tr><td width="150" style="border-bottem: solid 3px black;"><i>Zieldatum</i></td><td width="465"><i>Meilenstein</i></td>
 <td width="150"><i>Zieldatum</i></td><td width="150"><i>Erreicht am</i></td><td width="465"><i>Meilenstein</i></td></tr>
-<tr><td>23.04.2020</td><td>Entscheidung zum Modifikationsthema</td><td>22.04.2020</td><td>23.04.2020</td><td>Fertigstellung aller PM-Dokumente zur Initialisierungsphase</td></tr>
-<tr><td>07.05.2020</td><td>Alle Logik-Block-Texturen erstellen</td><td>23.04.2020</td><td>23.04.2020</td><td>Projektdefinition</td></tr>
-<tr><td>07.05.2020</td><td>Logik für die Blöcke im MCreator-Projekt implementieren</td><td>23.04.2020</td><td>21.04.2020</td><td>Logik für die Blöcke definieren</td></tr>
+<tr><td>23.04.2020</td><td>Entscheidung zum Modifikationsthema</td><td>22.04.2020</td><td>23.04.2020</td><td>PM-Dokumente zur Initialisierungsphase sind fertig gestellt</td></tr>
+<tr><td>07.05.2020</td><td>Alle Logik-Block-Texturen wurden erstellt</td><td>23.04.2020</td><td>23.04.2020</td><td>Projektdefinition</td></tr>
+<tr><td>07.05.2020</td><td>Logik für die Blöcke im MCreator-Projekt wurden implementiert</td><td>23.04.2020</td><td>21.04.2020</td><td>Logik für die Blöcke sind definiert</td></tr>
 
 </tbody>
 </table>
