@@ -24,6 +24,8 @@ Die ersten Aufgaben wurden bereits bearbeitet und eine Fragen beantwortet. Das P
 <li>Proof of Concept </li>
 <li>erste Programmteile geschrieben </li>
 <li>Pflichtenheft, Projektstatus-Vorlage, Budgetplanung erstellt </li>
+
+</ul>
 <br><br>
 2. Projektstatus 23.04.2020
 <ul>
