@@ -122,3 +122,6 @@ Projektlog<br>
   <li> Ja     |||||</li>
   <li>Nein</li>
   </ul>
+
+14. Besprechung:
+Wir machen einen Hub-Block, der beispielsweise aus 3 Stone Slabs, 3 Redstone-Fackeln und einem "Logik Rechner" gebaut wird. Wir impelemtieren einen Tisch auf dem die Upgrades hergestellt werden können für In- und Outputs und die jeweiligen GATE-Upgrades.
