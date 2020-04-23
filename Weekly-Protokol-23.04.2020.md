@@ -35,6 +35,7 @@ Die ersten Aufgaben wurden bereits bearbeitet und eine Fragen beantwortet. Das P
 </ul></li>
 <li>Alle Meilensteine rüber; Ergänzung Zieldatum in Erreichte meilensteine</li>
 <li>Grün;sie 1.</li>
+</ul>
 <br><br>
 3. Bisherige Ergebnisse MCreator<br>
   3.1 Redstone<br>
