@@ -1,14 +1,6 @@
 ### Projektstatus (wöchentlich)
 - [Projektstatus (16.04.2020)](https://github.com/Gnuhry/PM_TINF19AI2/wiki/Projektstatus-16.04.2020)
 
-***
-
-### Externe Dateien
-- <a href="https://1drv.ms/x/s!ArVMeQIU12xUth1B8Py_FvO7YpVA?e=YOrfzI">Projektlog</a> <br>
-- <a href="https://yopad.eu/p/Gemeinsames_Protokoll_Modifikation-365days">Gemeinsames Protokoll</a> <br>
-- <a href="https://1drv.ms/x/s!ArVMeQIU12xUtiCRoLBiumDSOYLf?e=YoUtq9">Budgetrechnung</a> <br>
-- <a href="https://1drv.ms/w/s!ArVMeQIU12xUtiJeeX31AtIfqdQr?e=yzbPj0">Pflichtenheft</a> 
-
 
 ***
 
@@ -17,6 +9,15 @@
 - [Erste Entscheidungen (09.04.2020)](https://github.com/Gnuhry/PM_TINF19AI2/wiki/Protokoll-9.April---Erste-Entscheidungen)<br>
 - [Weekly, Projektlog, Projektstatus (16.04.2020)](https://github.com/Gnuhry/PM_TINF19AI2/wiki/Protokoll-16.04.2020---Weekly,-Projektlog,-Projektstatus)
 - [Weekly (23.04.2020)](https://github.com/Gnuhry/PM_TINF19AI2/wiki/Protokol-23.04.2020)
+
+***
+
+
+### Externe Dateien
+- <a href="https://1drv.ms/x/s!ArVMeQIU12xUth1B8Py_FvO7YpVA?e=YOrfzI">Projektlog</a> <br>
+- <a href="https://yopad.eu/p/Gemeinsames_Protokoll_Modifikation-365days">Gemeinsames Protokoll</a> <br>
+- <a href="https://1drv.ms/x/s!ArVMeQIU12xUtiCRoLBiumDSOYLf?e=YoUtq9">Budgetrechnung</a> <br>
+- <a href="https://1drv.ms/w/s!ArVMeQIU12xUtiJeeX31AtIfqdQr?e=yzbPj0">Pflichtenheft</a> 
 
 ***
 
