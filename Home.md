@@ -8,3 +8,6 @@
 <li>Tim Köpper</li>
 <li>Leander Christian Prange</li>
 <li>Silas Wessely</li>
+
+
+<img src="https://github.com/PMTINF19AI2/PMTINF19AI2.github.io/blob/master/Projektstrukturplan-Vorlage.png">
