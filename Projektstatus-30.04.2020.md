@@ -51,12 +51,11 @@
 <tbody>
 <tr><td width="150" style="border-bottem: solid 3px black;"><i>Zieldatum</i></td><td width="465"><i>Meilenstein</i></td>
 <td width="150"><i>Zieldatum</i></td><td width="150"><i>Erreicht am</i></td><td width="465"><i>Meilenstein</i></td></tr>
-<tr><td>23.04.2020</td><td>Entscheidung zum Modifikationsthema</td><td>22.04.2020</td><td>23.04.2020</td><td>PM-Dokumente zur Initialisierungsphase sind fertig gestellt</td></tr>
-<tr><td>07.05.2020</td><td>Alle Logik-Block-Texturen wurden erstellt</td><td>23.04.2020</td><td>23.04.2020</td><td>Projektdefinition</td></tr>
-<tr><td>07.05.2020</td><td>Logik für die Blöcke im MCreator-Projekt wurden implementiert</td><td>23.04.2020</td><td>21.04.2020</td><td>Logik für die Blöcke sind definiert</td></tr>
-<tr><td>07.05.2020</td><td>GUI ist fertiggestellt</td><td>23.04.2020</td><td>23.04.2020</td><td>Entscheidung Modifikationsthema</td></tr>
+<tr><td>07.05.2020</td><td>Alle Logik-Block-Texturen wurden erstellt</td><td>22.04.2020</td><td>23.04.2020</td><td>PM-Dokumente zur Initialisierungsphase sind fertig gestellt</td></tr>
+<tr><td>07.05.2020</td><td>Logik für die Blöcke im MCreator-Projekt wurden implementiert</td><td>23.04.2020</td><td>23.04.2020</td><td>Projektdefinition</td></tr>
+<tr><td>07.05.2020</td><td>GUI ist fertiggestellt</td><td>23.04.2020</td><td>21.04.2020</td><td>Logik für die Blöcke sind definiert</td></tr>
+<tr><td>14.05.2020</td><td>Grundfunktionalitäten des Blocks wurden implementiert</td><td>23.04.2020</td><td>23.04.2020</td><td>Entscheidung Modifikationsthema</td></tr>
 <tr><td>14.05.2020</td><td>Eine Mod Website wurde erstellt</td><td></td><td></td><td></td></tr>
-<tr><td>14.05.2020</td><td>Grundfunktionalitäten des Blocks wurden implementiert</td><td></td><td></td><td></td></tr>
 <tr><td>21.05.2020</td><td>Die Website ist aus dem Internet erreichbar</td><td></td><td></td><td></td></tr>
 <tr><td>28.05.2020</td><td>Craftingrezepte wurden erstellt</td><td></td><td></td><td></td></tr>
 <tr><td>11.06.2020</td><td>Grundfunktionalitäten des Blocks wurden implementiert</td><td></td><td></td><td></td></tr>
