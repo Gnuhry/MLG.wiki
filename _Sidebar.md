@@ -32,5 +32,5 @@
 ### Weiteres
 - [Spezifische Themendefinition](https://github.com/Gnuhry/PM_TINF19AI2/wiki/Protokoll-Besprechung--Spezifische-Themendefinition)<br>
 - [Weitere Links](https://github.com/Gnuhry/PM_TINF19AI2/wiki/Links)
--[Projektstrukturplan](https://www.lucidchart.com/invitations/accept/c8878b99-0202-4e2d-86a9-b8f886b29709)
-
+- [Projektstrukturplan](https://www.lucidchart.com/invitations/accept/c8878b99-0202-4e2d-86a9-b8f886b29709)
+- [Risikoanalyse] (https://docs.google.com/spreadsheets/d/11oScP764j_OvZS6i6hVZxpa4ihliMvh0bK13fSh0yWE/edit?usp=sharing)
