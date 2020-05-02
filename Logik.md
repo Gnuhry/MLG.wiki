@@ -1,21 +1,21 @@
-**AND GATE **
+**AND GATE**
 (A&(B&C)), (A&B), F
 
-**OR GATE **
+**OR GATE**
 (A|(B|C)), (A|B), F
 
-**NOT GATE **
+**NOT GATE**
 F, F, (!A)
 
-**NAND GATE **
+**NAND GATE**
 (!(A&(B&C))), (!(A&B)), F
 
-**NOR GATE **
+**NOR GATE**
 (!(A|(B|C))), (!(A|B)), F
 
-**XOR GATE **
+**XOR GATE**
 ?, (((!A)&B)|((!B)&A)), F
 
-**XNOR GATE **
+**XNOR GATE**
 ?, (!(((!A)&B)|((!B)&A))), F
 
