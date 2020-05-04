@@ -1,4 +1,4 @@
-![]( https://hcti.io/v1/image/8ea97e86-2b6b-42c3-a8f7-e2b7109ea906)
+![MLG](https://pmtinf19ai2.github.io/images/logo_ohneText.png)
 
 <h1>Projektteam</h1>
 <ul>
