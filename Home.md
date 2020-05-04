@@ -1,5 +1,4 @@
-![MLG](https://pmtinf19ai2.github.io/images/logo_ohneText.png)
-
+[![MLG](https://pmtinf19ai2.github.io/images/logo_ohneText.png)](https://pmtinf19ai2.github.io/)
 <h1>Projektteam</h1>
 <ul>
 <li>Jannik Junker</li>
