@@ -9,4 +9,4 @@
 <li>Silas Wessely</li>
 
 
-<img src="https://github.com/PMTINF19AI2/PMTINF19AI2.github.io/blob/master/Projektstrukturplan-Vorlage.png">
+<img src="https://github.com/PMTINF19AI2/PMTINF19AI2.github.io/blob/master/Projektstrukturplan.png?raw=true">
