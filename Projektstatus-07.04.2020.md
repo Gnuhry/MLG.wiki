@@ -34,7 +34,7 @@
 </tr>
 <tr>
 <td width="20px"></td><td width="20px"></td><td width="20px">X</td>
-<td width="20px"></td><td width="20px">X</td><td width="20px"></td>
+<td width="20px"></td><td width="20px"></td><td width="20px">X</td>
 <td width="20px"></td><td width="20px"></td><td width="20px">X</td>
 <td width="20px"></td><td width="20px">X</td><td width="20px"></td>
 <td width="20px"></td><td width="20px">X</td><td width="20px"></td>
@@ -55,13 +55,10 @@
 <tr><td>07.05.2020</td><td>Logik für die Blöcke im MCreator-Projekt wurden implementiert</td><td>23.04.2020</td><td>23.04.2020</td><td>Projektdefinition</td></tr>
 <tr><td>07.05.2020</td><td>GUI ist fertiggestellt</td><td>23.04.2020</td><td>21.04.2020</td><td>Logik für die Blöcke sind definiert</td></tr>
 <tr><td>14.05.2020</td><td>Grundfunktionalitäten des Blocks wurden implementiert</td><td>23.04.2020</td><td>23.04.2020</td><td>Entscheidung Modifikationsthema</td></tr>
-<tr><td>14.05.2020</td><td>Eine Mod Website wurde erstellt</td><td></td><td></td><td></td></tr>
-<tr><td>21.05.2020</td><td>Die Website ist aus dem Internet erreichbar</td><td></td><td></td><td></td></tr>
-<tr><td>28.05.2020</td><td>Craftingrezepte wurden erstellt</td><td></td><td></td><td></td></tr>
+<tr><td>28.05.2020</td><td>Craftingrezepte wurden erstellt</td><td>14.05.2020</td><td>01.05.2020</td><td>Eine Mod-Website wurde erstellt</td></tr>
+<tr><td>11.06.2020</td><td>Modifikation steht zur Verfügung</td><td>21.05.2020</td><td>03.05.2020</td><td>Die Website ist aus dem Internet erreichbar</td></tr>
+<tr><td>11.06.2020</td><td>Installation der Mod ist möglich</td><td>07.05.2020</td><td>04.05.2020</td><td>Risikoanalyse</td></tr>
 <tr><td>11.06.2020</td><td>Grundfunktionalitäten des Blocks wurden implementiert</td><td></td><td></td><td></td></tr>
-<tr><td>11.06.2020</td><td>Installation der Mod ist möglich</td><td></td><td></td><td></td></tr>
-<tr><td>11.06.2020</td><td>Modifikation steht zur Verfügung</td><td></td><td></td><td></td></tr>
-
 </tbody>
 </table>
 
@@ -78,7 +75,7 @@
 </tr>
 <tr>
 <td width="80px"><img src="https://hcti.io/v1/image/b5043086-9d02-4cc7-a11f-cbaaab52452a" width="70px"></td>
-<td>Projekt liegt im Plan</td><td width="665px">Alle Issues und Aufgaben, die sich für die Woche vorgenommen wurden, wurden erledigt und im Weekly besprochen. Es besteht kein Verzug in Hinsicht auf die Meilensteine</td>
+<td>Projekt liegt im Plan</td><td width="665px">Der vergangene Sprint wurde gut genutzt und alle zu erreichenden Meilensteine wurden erreicht und alle Teilaufgaben abgeschlossen. Es wurden bereits einige Dinge für den kommenden Sprint vorbereitet.</td>
 </tr>
 </table>
 <img src="https://hcti.io/v1/image/ed3d7ef0-4c17-49b4-8d72-3169831f92e6" width="50">
