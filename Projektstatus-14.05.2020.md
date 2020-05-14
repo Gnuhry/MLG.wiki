@@ -27,8 +27,8 @@
 </tr>
 <tr>
 <td rowspan="2">09.04.2020</td>
-<td colspan="3"></td><td rowspan="2">23.<br>04.<br>2020</td><td colspan="3"></td><td rowspan="2">2</td>
-<td colspan="3"></td><td rowspan="2">3</td><td colspan="3"></td><td rowspan="2">4</td>
+<td colspan="3"></td><td rowspan="2">23.<br>04.<br>2020</td><td colspan="3"></td><td rowspan="2">07.<br>05.<br>2020</td>
+<td colspan="3"></td><td rowspan="2">07.<br>05.<br>2020</td><td colspan="3"></td><td rowspan="2">4</td>
 <td colspan="3"></td><td rowspan="2">5</td><td colspan="3"></td><td rowspan="2">6</td>
 <td rowspan="2">17.06.2020</td>
 </tr>
@@ -64,6 +64,7 @@
 
 <img src="https://hcti.io/v1/image/f38e3453-129d-4447-a70a-ec22dacfa3e7">
 Als aktuell größtes Risiko erachten wir:
+Aktuell haben wir große Probleme das Programm mit weniger als 2,5 GB RAM zu starten. Dieses Risiko erachten wir als relativ hoch, da wir bei gleichbleibendem Status die Systemanforderungen anheben müssen, was wir unbedingt vermeiden wollen.
 
 
 <img src="https://hcti.io/v1/image/7f6d392a-75a4-4bfd-a14d-b6243faf32c6">
