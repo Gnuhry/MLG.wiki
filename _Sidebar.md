@@ -22,6 +22,7 @@
 - <a href="https://1drv.ms/x/s!ArVMeQIU12xUtiCRoLBiumDSOYLf?e=YoUtq9">Budgetrechnung</a> <br>
 - <a href="https://1drv.ms/w/s!ArVMeQIU12xUtiJeeX31AtIfqdQr?e=hmkVn4">Pflichtenheft</a> 
 - <a href="https://1drv.ms/x/s!ArVMeQIU12xUuyxmFOOBENW8Gnym?e=2hoLIG">Risikoanalyse</a>
+- <a href="https://1drv.ms/x/s!ArVMeQIU12xUgY5pQKdcjfjOzTWSJQ?e=DgxieY">Umfeldanalyse</a>
 - <a href="https://pmtinf19ai2.github.io/">Mod-Website</a>
 
 ***
