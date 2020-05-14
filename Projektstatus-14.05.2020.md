@@ -63,9 +63,9 @@
 </table>
 
 <img src="https://hcti.io/v1/image/f38e3453-129d-4447-a70a-ec22dacfa3e7">
-Als aktuell größtes Risiko erachten wir:
+Als aktuell größtes Risiko erachten wir:<br>
 Aktuell haben wir große Probleme das Programm mit weniger als 2,5 GB RAM zu starten. Dieses Risiko erachten wir als relativ hoch, da wir bei gleichbleibendem Status die Systemanforderungen anheben müssen, was wir unbedingt vermeiden wollen.
-
+<br>
 
 <img src="https://hcti.io/v1/image/7f6d392a-75a4-4bfd-a14d-b6243faf32c6">
 
