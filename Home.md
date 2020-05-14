@@ -1,6 +1,6 @@
 [![MLG](https://pmtinf19ai2.github.io/images/logo_ohneText.png)](https://pmtinf19ai2.github.io/)
 
-<img src="https://github.com/PMTINF19AI2/PMTINF19AI2.github.io/blob/master/images/logicBlock-Logo3d2.png?raw=true">
+<img src="https://github.com/PMTINF19AI2/PMTINF19AI2.github.io/blob/master/images/logicBlock-Logo3d2.png?raw=true" width="50%">
 <p>Weiter Informationen finden Sie <a href="minekraft-logik-gatter.de">hier</a>!</p>
 
 <h1>Projektteam</h1>
