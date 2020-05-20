@@ -14,3 +14,4 @@
 
 
 <img src="https://github.com/PMTINF19AI2/PMTINF19AI2.github.io/blob/master/Projektstrukturplan.png?raw=true">
+<img src="https://github.com/PMTINF19AI2/PMTINF19AI2.github.io/blob/master/Workflow%20Release%20MLG.png?raw=true">
