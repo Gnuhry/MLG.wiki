@@ -5,6 +5,7 @@
 - [Projektstatus (07.05.2020)](https://github.com/Gnuhry/PM_TINF19AI2/wiki/Projektstatus-07.04.2020)
 - [Projektstatus (14.05.2020)](https://github.com/Gnuhry/PM_TINF19AI2/wiki/Projektstatus-14.05.2020)
 - [Projektstatus (20.05.2020)](https://github.com/Gnuhry/MLG/wiki/Projektstatus-20.05.2020)
+- [Projektstatus (28.05.2020)](https://github.com/Gnuhry/MLG/wiki/Projektstatus-28.05.2020)
 
 ***
 
