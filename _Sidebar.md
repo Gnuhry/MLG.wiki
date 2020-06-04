@@ -27,6 +27,7 @@
 - <a href="https://1drv.ms/x/s!ArVMeQIU12xUgY5pQKdcjfjOzTWSJQ?e=DgxieY">Umfeld-/Stakeholderanalyse</a>
 - <a href="https://pmtinf19ai2.github.io/">Mod-Website</a>
 - <a href="https://1drv.ms/x/s!AvliY21IyJzdqjAUV_Kb1HoMfcZB?e=MeiZ3e">Earned Value Analyse</a>
+- <a href="https://github.com/Gnuhry/MLG.wiki.git">PowerPoint</a>
 
 ***
 
